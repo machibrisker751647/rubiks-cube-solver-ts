@@ -1,0 +1,15 @@
+{
+  "name": "rubiks-cube-solver-ts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Kociemba two-phase 3x3 Rubik's Cube solver for Node.js",
+  "scripts": {
+    "start": "node main.ts",
+    "test": "node test.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
+}
